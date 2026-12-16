@@ -1,0 +1,6 @@
+<Atlas>
+    <Texture filename="modicon.tex" />
+    <Elements>
+        <Element name="modicon.tex" u1="0.0019531250" v1="0.0019531250" u2="0.9980468750" v2="0.9980468750" />
+    </Elements>
+</Atlas>
